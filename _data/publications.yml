@@ -3,6 +3,18 @@ sections:
     title: International Publications
     subtitle: Peer-reviewed international conferences, journals, and workshops
     entries:
+      - period: "To appear"
+        title: "Towards Accountable Charging in Cross-Operator 5G Networks using TEEs"
+        authors: "Mijin Shin, Wooram Park, Sangwook Bae, CheolJun Park†, and Seongmin Kim†"
+        venue: "IEEE INFOCOM 2027"
+        type: "Conference"
+
+      - period: "Dec 2026"
+        title: "Devilray: A Reconfigurable Adversarial Baseline for Revealing Blind Spots in Fake Base Station Detection"
+        authors: "Taekkyung Oh*, Duckwoo Kim*, Hansung Bae, Beomseok Oh, CheolJun Park, Tyler Tucker, Nathaniel Bennett, Sangwook Bae, Byeongdo Hong, Patrick Traynor, and Yongdae Kim"
+        venue: "IEEE ACSAC 2026"
+        type: "Conference"
+
       - period: "May 2026"
         title: "POSTER: Accountable Cross-Operator 5G Charging via TEEs"
         authors: "Mijin Shin, Wooram Park, Sangwook Bae, CheolJun Park†, and Seongmin Kim†"
