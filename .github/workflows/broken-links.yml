@@ -48,5 +48,16 @@ jobs:
         uses: lycheeverse/lychee-action@v1.9.0
         with:
           fail: true
-          # removed md files that include liquid tags
-          args: --user-agent 'curl/7.54' --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _posts/2023-04-24-videos.md --verbose --no-progress './**/*.md' './**/*.html'
+          # Liquid URLs are resolved by Jekyll and checked in broken-links-site.yml.
+          # Apple rate-limits automated clients; the application form requires a Google login.
+          args: >-
+            --user-agent 'curl/7.54'
+            --exclude '(?i)(%7b|\{){2}'
+            --exclude '^https://support\.apple\.com/(en-qa/HT213676|en-my/HT212814)$'
+            --exclude '^https://docs\.google\.com/forms/d/e/1FAIpQLSeoSbBDg6Z9Lwkzchgs7tOq-oREBJB2qqhF8hcGigoeYtmrPw/viewform(\?|$)'
+            --exclude-path README.md
+            --exclude-path _pages/404.md
+            --exclude-path _pages/blog.md
+            --exclude-path _posts/2018-12-22-distill.md
+            --exclude-path _posts/2023-04-24-videos.md
+            --verbose --no-progress './**/*.md' './**/*.html'

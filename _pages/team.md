@@ -14,6 +14,7 @@ nav_order: 2
 {% assign alumni_members = site.members | sort: "order" | where: "group", "Alumni" %}
 
 {% if faculty_members.size > 0 %}
+
 <section class="team-section">
 <h2 class="team-group">Faculty</h2>
 <div class="faculty-grid">
@@ -44,6 +45,7 @@ nav_order: 2
 {% for group in current_groups %}
 {% assign members = site.members | sort: "order" | where: "group", group %}
 {% if members.size > 0 %}
+
 <section class="team-section">
 <h2 class="team-group">{{ group }}</h2>
 <div class="member-grid">
@@ -70,6 +72,7 @@ nav_order: 2
 {% endfor %}
 
 {% if alumni_members.size > 0 %}
+
 <section class="team-section">
 <h2 class="team-group">Alumni</h2>
 <div class="alumni-archive">

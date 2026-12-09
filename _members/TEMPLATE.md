@@ -12,7 +12,7 @@ team_frontpage: true
 title: English Name
 description: Profile of English Name, Student Researcher at the KHU-SysSec.
 lastname: Surname
-publications: 'author^=*Surname'
+publications: "author^=*Surname"
 
 profile:
   name: 한글이름
@@ -42,7 +42,7 @@ I am a **bachelor's student** in the [Dept. of Computer Science & Engineering](h
 ## Activities
 
 - **Research Intern**, Some Security Lab  
-   *Jul. 2025 ~ Sep. 2025*
+   _Jul. 2025 ~ Sep. 2025_
 
 - **Member of [Some Club](https://example.com)** (2024 ~ Present)  
    One-line description of what you did

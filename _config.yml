@@ -8,15 +8,15 @@
 #   (KR) 경기도 용인시 기흥구 덕영대로 1732 경희대학교 국제캠퍼스 우정원 6040호 <br>
 #   Email: cheoljunp@khu.ac.kr
 #   Tel: +82-31-201-3771
-# </div> 
+# </div>
 
 title: SysSec Lab # the website title (if blank, full name will be used instead)
-first_name: 
-middle_name: 
+first_name:
+middle_name:
 last_name: System Security Lab @ KHU
 email: cheoljunp@khu.ac.kr
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  The System Security Lab at Kyung Hee University. 
+  The System Security Lab at Kyung Hee University.
 footer_text: |
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> <br>
   (KR) 경기도 용인시 기흥구 덕영대로 1732 경희대학교 국제캠퍼스 우정원 7034호 <br> 
@@ -29,7 +29,7 @@ lang: kr # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://khu-syssec.github.io # the base hostname & protocol for your site
-baseurl:  # the subpath of your site, e.g. /blog/. Leave blank for root
+baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
@@ -128,9 +128,8 @@ youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 zotero_username: # your zotero username
 
 contact_note: >
-  Send us an email. 
+  Send us an email.
 # (Email) cheoljunp@khu.ac.kr, (Tel) +31-201-3771
-
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
 # -----------------------------------------------------------------------------
@@ -329,7 +328,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: 
+  last_name:
   first_name: []
 
   style: apa

@@ -17,7 +17,7 @@ li,
 span,
 strong {
   color: var(--global-text-color);
-  font-family: 'Pretendard', 'Roboto', sans-serif;
+  font-family: "Pretendard", "Roboto", sans-serif;
 }
 
 hr {
@@ -175,7 +175,6 @@ ul.task-list input[type="checkbox"] {
   overflow: hidden; /* 내부 정리 */
   transition: all 0.3s ease-in-out; /* 부드러운 애니메이션 */
 
-
   .card-img {
     width: 80%;
     padding-top: 1.25rem;
@@ -321,7 +320,7 @@ ul.task-list input[type="checkbox"] {
   }
 
   .navbar-brand.title {
-    font-family: 'Pretendard', 'Roboto', sans-serif;
+    font-family: "Pretendard", "Roboto", sans-serif;
     // font-family: 'Roboto', sans-serif;
     font-size: 1.8rem; /* 크기 조절 */
     font-weight: bold;

@@ -9,7 +9,7 @@ team_frontpage: true
 title: Jeongsik Park (🪖~2027)
 description: Profile of BS Jeongsik Park, Student Researcher at the KHU-SysSec.
 lastname: jeongsik
-publications: 'author^=*jeongsik'
+publications: "author^=*jeongsik"
 
 teaser: >
   I am a bachelor's student in Computer Engineering at Kyung Hee University. I'm interested in network security, satellite security, and cryptography.
@@ -25,7 +25,6 @@ profile:
   cv: https://sat0317.notion.site/4bacba30e91d42a5932ae999c645524e
   scholar: 6q1BWbYAAAAJ
 ---
-
 
 **Bachelor's student** (Mar. 2023 ~) in the [Kyung Hee University](https://khu.ac.kr)
 

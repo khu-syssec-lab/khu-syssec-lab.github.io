@@ -9,7 +9,7 @@ team_frontpage: true
 title: Jiwon Park
 description: Profile of MS Jiwon Park, Student Researcher at the KHU-SysSec.
 lastname: Park
-publications: 'author^=*Park'
+publications: "author^=*Park"
 teaser: >
   M.S. Candidate. Student Researcher at the KHU-SysSec. Interested in Cellular Security.
 

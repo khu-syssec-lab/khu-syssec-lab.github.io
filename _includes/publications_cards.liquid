@@ -13,7 +13,9 @@
   <section class="pub-section" id="{{ section.id }}">
     <div class="pub-section-head">
       <h2>{{ section.title }}</h2>
-      {% if section.subtitle %}<p>{{ section.subtitle }}</p>{% endif %}
+      {% if section.subtitle %}
+        <p>{{ section.subtitle }}</p>
+      {% endif %}
     </div>
     {% if section.note %}
       <p class="pub-section-note">{{ section.note }}</p>
@@ -29,8 +31,12 @@
               <div class="pub-authors">{{ pub.authors }}</div>
               <div class="pub-venue-row">
                 <span class="pub-venue">{{ pub.venue }}</span>
-                {% if pub.type %}<span class="pub-type">{{ pub.type }}</span>{% endif %}
-                {% if pub.award %}<span class="pub-award">{{ pub.award }}</span>{% endif %}
+                {% if pub.type -%}
+                  <span class="pub-type">{{ pub.type }}</span>
+                {%- endif %}
+                {% if pub.award -%}
+                  <span class="pub-award">{{ pub.award }}</span>
+                {%- endif %}
               </div>
               {% if pub.links %}
                 <div class="pub-links">
@@ -41,8 +47,12 @@
                     {% endunless %}
                     <a href="{{ paper_href }}" target="_blank" rel="noopener noreferrer">Paper</a>
                   {% endif %}
-                  {% if pub.links.code %}<a href="{{ pub.links.code }}" target="_blank" rel="noopener noreferrer">Code</a>{% endif %}
-                  {% if pub.links.news %}<a href="{{ pub.links.news }}" target="_blank" rel="noopener noreferrer">News</a>{% endif %}
+                  {% if pub.links.code -%}
+                    <a href="{{ pub.links.code }}" target="_blank" rel="noopener noreferrer">Code</a>
+                  {%- endif %}
+                  {% if pub.links.news -%}
+                    <a href="{{ pub.links.news }}" target="_blank" rel="noopener noreferrer">News</a>
+                  {%- endif %}
                 </div>
               {% endif %}
             </div>

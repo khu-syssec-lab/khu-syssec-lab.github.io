@@ -10,13 +10,16 @@ layout: default
       <!-- Title -->
       <span class="lab-title">
         {% if site.title == 'blank' %}
-          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}
+          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.last_name }}
         {% else %}
           {{ site.title }}
         {% endif %}
       </span>
     </h1>
-    {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
+    {% if page.subtitle %}
+      <p class="desc">{{ page.subtitle }}</p>
+    {% endif %}
   </header>
 
   <article class="home-about-article">
@@ -41,7 +44,7 @@ layout: default
 
         {% assign gallery_slides = '' | split: '' %}
         {% if site.features.gallery %}
-          {% assign gallery_slides = site.data.gallery | sort: "date" | reverse | slice: 0, 6 %}
+          {% assign gallery_slides = site.data.gallery | sort: 'date' | reverse | slice: 0, 6 %}
         {% endif %}
 
         <div class="{{ profile_carousel_class }}" data-profile-carousel>
@@ -53,7 +56,7 @@ layout: default
                 alt="{{ page.profile.image }}"
                 data-caption="{{ page.profile.more_info | strip_html | escape }}"
                 loading="eager"
-              />
+              >
               {% for item in gallery_slides %}
                 <img
                   class="profile-carousel-img {{ profile_image_class }}"
@@ -61,7 +64,7 @@ layout: default
                   alt="{{ item.title | escape }}"
                   data-caption="{{ item.title | escape }}"
                   loading="lazy"
-                />
+                >
               {% endfor %}
             </div>
             {% if gallery_slides.size > 0 %}
@@ -97,26 +100,50 @@ layout: default
 
                 function show(index) {
                   current = (index + imgs.length) % imgs.length;
-                  imgs.forEach(function (img, i) { img.classList.toggle('is-active', i === current); });
-                  dots.forEach(function (dot, i) { dot.classList.toggle('is-active', i === current); });
+                  imgs.forEach(function (img, i) {
+                    img.classList.toggle('is-active', i === current);
+                  });
+                  dots.forEach(function (dot, i) {
+                    dot.classList.toggle('is-active', i === current);
+                  });
                   if (caption) caption.textContent = imgs[current].getAttribute('data-caption') || '';
                 }
 
                 var prevBtn = root.querySelector('.profile-carousel-nav.prev');
                 var nextBtn = root.querySelector('.profile-carousel-nav.next');
-                if (prevBtn) prevBtn.addEventListener('click', function () { show(current - 1); });
-                if (nextBtn) nextBtn.addEventListener('click', function () { show(current + 1); });
-                dots.forEach(function (dot, i) { dot.addEventListener('click', function () { show(i); }); });
+                if (prevBtn)
+                  prevBtn.addEventListener('click', function () {
+                    show(current - 1);
+                  });
+                if (nextBtn)
+                  nextBtn.addEventListener('click', function () {
+                    show(current + 1);
+                  });
+                dots.forEach(function (dot, i) {
+                  dot.addEventListener('click', function () {
+                    show(i);
+                  });
+                });
 
                 var viewport = root.querySelector('.profile-carousel-viewport');
                 var touchStartX = null;
-                viewport.addEventListener('touchstart', function (e) { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
-                viewport.addEventListener('touchend', function (e) {
-                  if (touchStartX === null) return;
-                  var dx = e.changedTouches[0].clientX - touchStartX;
-                  if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1));
-                  touchStartX = null;
-                }, { passive: true });
+                viewport.addEventListener(
+                  'touchstart',
+                  function (e) {
+                    touchStartX = e.changedTouches[0].clientX;
+                  },
+                  { passive: true }
+                );
+                viewport.addEventListener(
+                  'touchend',
+                  function (e) {
+                    if (touchStartX === null) return;
+                    var dx = e.changedTouches[0].clientX - touchStartX;
+                    if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1));
+                    touchStartX = null;
+                  },
+                  { passive: true }
+                );
               });
             })();
           </script>

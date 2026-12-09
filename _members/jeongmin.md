@@ -6,11 +6,10 @@ group_rank: 11
 order: 1
 team_frontpage: true
 
-
 title: Jeongmin Choi
 description: Profile of MS Jeongmin Choi, Student Researcher at the KHU-SysSec.
 lastname: Choi
-publications: 'author^=*Choi'
+publications: "author^=*Choi"
 
 teaser: >
   I am a M.S. Candidate in Computer Engineering, specializing in Convergence Security at KyungHee University. I'm interested in Cellular Security and practical vulnerabilities within mobile communication systems.

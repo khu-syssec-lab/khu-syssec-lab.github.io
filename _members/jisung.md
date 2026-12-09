@@ -10,7 +10,7 @@ team_frontpage: true
 title: Jisung Jung
 description: Profile of Jisung Jung, Student Researcher at the KHU-SysSec.
 lastname: Jung
-publications: 'author^=*Jung'
+publications: "author^=*Jung"
 
 profile:
   name: 정지성
@@ -34,7 +34,6 @@ I am a **bachelor's student** in the [Dept. of Artificial Intelligence](https://
    Kyung Hee University
 
 ## Activities
-
 
 - **Member of [NET](https://github.com/NET-Organization)** (2023 ~ 2026)  
    Participated in an algorithm study

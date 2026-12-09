@@ -2,14 +2,14 @@
 layout: page
 permalink: /research/
 title: Research
-description: 
+description:
 nav: true
 nav_order: 3
 ---
 
 {% include research_overview.liquid %}
 
-<!-- 
+<!--
 ## Cellular Network Security
 
 We study security vulnerabilities in commercial cellular devices and networks by analyzing protocol implementations and specifications. Our research covers various cellular protocol layers, from legacy systems to modern networks.
@@ -39,7 +39,6 @@ We explore how large language models (LLMs) can assist in identifying protocol-l
 - **Cross-standard inconsistency mining**: Detect mismatches and ambiguities across different releases or protocol documents
  -->
 
-
 <!-- ### • Security Analysis of Commercial Cellular Devices and Networks
 
 Modern cellular systems—from legacy 2G networks to today’s 5G Standalone architecture—are incredibly complex and rely on numerous protocol layers such as NAS, RRC, and SIP (VoNR). While these protocols are standardized, their actual implementations in smartphones and network equipment often diverge from the specs, leaving room for subtle but critical security flaws.
@@ -65,10 +64,11 @@ Our research focuses on identifying vulnerabilities in real-world devices and in
 Our goal is to uncover both implementation-level bugs and standard-level design weaknesses that can impact the confidentiality, integrity, or availability of cellular services.
 
 **Focus areas**:
-- NAS/RRC/VoNR protocol fuzzing using OTA interfaces  
-- State-machine inconsistency and authentication bypass  
+
+- NAS/RRC/VoNR protocol fuzzing using OTA interfaces
+- State-machine inconsistency and authentication bypass
 - Exploit scenarios involving malformed signaling, rogue reconfiguration, and spec violations
-- Security analysis of ORAN interfaces (e.g., E2, A1, O1) and components (DU/CU)  
+- Security analysis of ORAN interfaces (e.g., E2, A1, O1) and components (DU/CU)
 
 <!-- <figure>
   <img src="{{ '/assets/img/ue-testing.png' | relative_url }}" alt="UE testing diagram" style="max-width: 100%;" />
@@ -94,11 +94,11 @@ As the 3GPP standard extends cellular connectivity to non-terrestrial networks (
 We analyze how key 5G NTN procedures, such as access and mobility management, behave under satellite constraints, and how they can be exploited. Our research also investigates practical threats including signal spoofing, unauthorized uplink transmission by rogue terminals, and the risks of over-the-air manipulation in satellite-based networks.
 
 **Focus areas**:
-- 5G NTN security testing, evaluation 
+
+- 5G NTN security testing, evaluation
 - Over-the-air spoofing and unauthorized uplink transmission
 - CubeSat and LEO satellite-specific security risks
 - Signal manipulation and eavesdropping threats in satellite environments
-  
 
 <!-- <figure>
   <img src="{{ '/assets/img/satellite-security.png' | relative_url }}" alt="Satellite security threats diagram" style="max-width: 100%;" />
@@ -126,8 +126,9 @@ Our work builds detection and defense mechanisms against such rogue entities. We
 Field experiments and testbed deployments are an essential part of this work, using SDR platforms and controlled attack emulation in live networks.
 
 **Focus areas**:
-- Detection of fake base stations 
-- Defense system for fake base station and malicious UEs 
+
+- Detection of fake base stations
+- Defense system for fake base station and malicious UEs
 - Behavior analysis of malicious UEs exploiting spec corner cases
 - Physical-layer and signaling-layer anomaly detection
 
@@ -163,9 +164,9 @@ Field experiments and testbed deployments are an essential part of this work, us
 In addition to our core research areas, we also explore several emerging and interdisciplinary topics in wireless and systems security. These projects are driven by curiosity, collaboration, and the goal of expanding our understanding of how modern systems behave in adversarial environments.
 
 These include:
+
 - **AI-guided protocol testing and vulnerability discovery** in cellular systems
 - **LLM-assisted analysis of cellular standards**, including automated extraction of protocol procedures and test input generation
 - **Security analysis of low-power wireless systems**
 - **Sensor-based attacks and signal-level interference**
 - **Early-stage investigations into physical-layer manipulation, side channels, and wireless privacy threats**
-

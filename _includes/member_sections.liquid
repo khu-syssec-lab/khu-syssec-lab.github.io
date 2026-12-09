@@ -28,7 +28,9 @@
 
   <section class="member-section" id="{{ section_id }}">
     <h2>{{ section.title }}</h2>
-    {% if section.subtitle %}<p class="member-section__subtitle">{{ section.subtitle }}</p>{% endif %}
+    {% if section.subtitle %}
+      <p class="member-section__subtitle">{{ section.subtitle }}</p>
+    {% endif %}
 
     {% if section.entries and section.entries.size > 0 %}
       {% comment %}
@@ -50,18 +52,26 @@
         {% for entry in section.entries %}
           <article class="member-entry">
             {% if has_period %}
-              <div class="member-entry__period">{% if entry.period != prev_period %}{{ entry.period }}{% endif %}</div>
+              <div class="member-entry__period">
+                {% if entry.period != prev_period %}{{ entry.period }}{% endif %}
+              </div>
               {% assign prev_period = entry.period %}
             {% endif %}
             <div class="member-entry__main">
-              {% if entry.title %}<div class="member-entry__title">{{ entry.title }}</div>{% endif %}
-              {% if entry.detail %}<div class="member-entry__detail">{{ entry.detail }}</div>{% endif %}
+              {% if entry.title %}
+                <div class="member-entry__title">{{ entry.title }}</div>
+              {% endif %}
+              {% if entry.detail %}
+                <div class="member-entry__detail">{{ entry.detail }}</div>
+              {% endif %}
               {% if entry.details %}
                 {% for d in entry.details %}
                   <div class="member-entry__detail">{{ d }}</div>
                 {% endfor %}
               {% endif %}
-              {% if entry.note %}<div class="member-entry__note">{{ entry.note }}</div>{% endif %}
+              {% if entry.note %}
+                <div class="member-entry__note">{{ entry.note }}</div>
+              {% endif %}
               {% if entry.links and entry.links.size > 0 %}
                 <div class="member-entry__links">
                   {% for link in entry.links %}
@@ -82,7 +92,10 @@
       <ul class="member-items">
         {% for item in section.items %}
           <li>
-            {% if item.label %}<strong>{{ item.label }}</strong>: {% endif %}{{ item.value | default: item }}
+            {% if item.label -%}
+              <strong>{{ item.label }}</strong>:
+            {% endif -%}
+            {{- item.value | default: item }}
           </li>
         {% endfor %}
       </ul>

@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: 
+description:
 nav: true
 nav_order: 6
 ---
@@ -10,16 +10,17 @@ nav_order: 6
 <!-- ## Courses -->
 
 #### List of courses
+
 - CSE201 Discrete Structure
 - CSE304 Algorithm
 - CSE406 Capstone Design
 - CSE495 Individual In-Depth Study
 - CSE7406 Advanced Information Security
 
-
 {% assign courses = site.courses | where: "past", false | reverse %}
 
 ### 📚 Current Courses
+
 <div class="table-responsive">
     <table class="table table-sm table-borderless">
         {% for course in courses %}
@@ -44,7 +45,9 @@ nav_order: 6
 
 {% assign past_courses = site.courses | where: "past", true | reverse %}
 {% if past_courses.size > 0 %}
+
 ### 🏛 Past Courses
+
 <div class="table-responsive">
     <table class="table table-sm table-borderless">
         {% for course in past_courses %}

@@ -9,7 +9,7 @@ team_frontpage: false
 title: Minju Byeon
 description: Profile of BS Minju Byeon, Student Researcher at the KHU-SysSec.
 lastname: minju
-publications: 'author^=*minju'
+publications: "author^=*minju"
 
 teaser: >
   I am a bachelor's student in Computer Engineering at Kyung Hee University.

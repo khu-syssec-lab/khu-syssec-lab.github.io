@@ -1,11 +1,11 @@
-{% assign sorted_gallery = site.data.gallery | sort: "date" | reverse %}
+{% assign sorted_gallery = site.data.gallery | sort: 'date' | reverse %}
 {% assign gallery_limit = include.limit | default: sorted_gallery.size %}
 
 <div class="lab-gallery-grid">
   {% for item in sorted_gallery limit: gallery_limit %}
     <figure class="lab-gallery-card">
       <a href="{{ '/assets/img/' | append: item.image | relative_url }}" target="_blank" rel="noopener noreferrer">
-        <img src="{{ '/assets/img/' | append: item.image | relative_url }}" alt="{{ item.title | escape }}" loading="lazy" />
+        <img src="{{ '/assets/img/' | append: item.image | relative_url }}" alt="{{ item.title | escape }}" loading="lazy">
       </a>
       <figcaption>
         <div class="lab-gallery-title">{{ item.title }}</div>

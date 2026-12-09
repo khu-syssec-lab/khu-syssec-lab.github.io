@@ -10,7 +10,7 @@ team_frontpage: true
 title: Soomin Lee
 description: Profile of Soomin Lee, Student Researcher at the KHU-SysSec.
 lastname: Lee
-publications: 'author^=*Lee'
+publications: "author^=*Lee"
 
 profile:
   name: 이수민
